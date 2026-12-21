@@ -1,2 +1,4 @@
+
 file add
 sm login add
+sm logout add
